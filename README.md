@@ -122,3 +122,7 @@ Bu proje bir topluluk girişimidir. Katkıda bulunmak için lütfen [CONTRIBUTIN
 <p align="center">
   <i>"Architecture is the art of how to waste space; Data Center Architecture is the science of how to use every millimeter for mission-critical reliability."</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
